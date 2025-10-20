@@ -1,1 +1,8 @@
-# ask_in_terminal
+
+add this in your `~/.zshrc`
+```bash
+ask(){
+    python ~/ask.py "$*"
+}
+```
+
